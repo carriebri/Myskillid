@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MySkillID • Show your skills. Get hired.</title>
+  <style>
+    :root{
+      --primary:#1E88E5;  /* trust blue */
+      --accent:#F57C00;   /* call-to-action orange */
+      --bg:#F5F7FB;
+      --text:#102A43;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;background:var(--bg);color:var(--text)}
+    header{padding:20px 16px;max-width:1000px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
+    .logo{font-weight:800;color:var(--primary);letter-spacing:.3px}
+    .lang{font-size:14px}
+    .lang select{padding:6px 10px;border:1px solid #d0d7de;border-radius:8px;background:#fff}
+    .hero{max-width:1000px;margin:24px auto;padding:32px 16px;display:grid;gap:24px;grid-template-columns:1fr}
+    .card{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:24px;box-shadow:0 4px 16px rgba(0,0,0,.05)}
+    h1{margin:0 0 12px;font-size:28px}
+    p{margin:0 0 12px;line-height:1.6}
+    .cta{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:12px 18px;border-radius:12px;font-weight:700}
+    .cta.secondary{background:var(--primary)}
+    .grid{display:grid;gap:16px}
+    @media(min-width:800px){
+      .hero{grid-template-columns:1.2fr .8fr}
+    }
+    footer{max-width:1000px;margin:16px auto 40px;padding:0 16px;color:#475569;font-size:14px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">MySkillID</div>
+    <div class="lang">
+      <label for="language">Language:</label>
+      <select id="language">
+        <option>English</option>
+        <option>Deutsch</option>
+        <option>Français</option>
+        <option>العربية</option>
+        <option>Swahili</option>
+      </select>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="card">
+      <h1>Show your skills. Get hired faster.</h1>
+      <p>Create a simple professional profile in minutes—no Word, no PowerPoint. Add your skills, experience, photo, and certificates. Share your link. Let companies find you.</p>
+      <p><a class="cta" href="https://tally.so/r/REPLACE_WITH_YOUR_FORM">Create My Profile</a>
+         <a class="cta secondary" href="#how">How it works</a></p>
+      <ul>
+        <li>Free to start</li>
+        <li>Mobile friendly</li>
+        <li>Multilingual (more coming)</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2 style="margin-top:0">For Companies</h2>
+      <p>Looking for skilled workers? Browse profiles by skill and location. Contact directly.</p>
+      <p><a class="cta secondary" href="#company">I’m a company</a></p>
+    </div>
+  </section>
+
+  <section id="how" class="hero" style="grid-template-columns:1fr">
+    <div class="card">
+      <h2 style="margin-top:0">How it works</h2>
+      <div class="grid">
+        <p>1) Click “Create My Profile” and fill a short form (name, skills, experience, location, languages, photo).</p>
+        <p>2) We generate a clean online CV page for you automatically.</p>
+        <p>3) Share your link or wait—companies can find you by skill & city.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="company" class="hero" style="grid-template-columns:1fr">
+    <div class="card">
+      <h2 style="margin-top:0">For Companies (Early Access)</h2>
+      <p>Tell us what skills you need. We’ll invite you to preview profiles in your city.</p>
+      <p><a class="cta" href="https://tally.so/r/REPLACE_WITH_COMPANY_FORM">Join company waitlist</a></p>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="y"></span> MySkillID • Made for skilled workers everywhere
+  </footer>
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
